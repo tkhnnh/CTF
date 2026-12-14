@@ -24,7 +24,7 @@ nmap --script vuln 10.10.179.37
 
 ## Accessing the target via port 8000
 
-![Screenshot_2025-06-21_23-10-12.png](Pyrat%20219f1e3c0f0e8000a189f12370a7ad7b/Screenshot_2025-06-21_23-10-12.png)
+![Screenshot_2025-06-21_23-10-12.png](Screenshot_2025-06-21_23-10-12.png)
 
 Connecting to target using `ncat`
 
